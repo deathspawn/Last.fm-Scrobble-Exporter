@@ -22,7 +22,7 @@ A lightweight Python utility to fetch and export your full Last.fm listening his
 1. Clone or download this repository:
    ```bash
    git clone https://github.com/deathspawn/Last.fm-Scrobble-Exporter.git
-   cd lastfm-scrobble-exporter
+   cd Last.fm-Scrobble-Exporter
    ```
 
 2. Open `export_scrobbles.py` and replace the placeholder values with your **Last.fm API Key** and **Last.fm Username**:
