@@ -21,7 +21,7 @@ A lightweight Python utility to fetch and export your full Last.fm listening his
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/deathspawn/lastfm-scrobble-exporter.git
+   git clone https://github.com/deathspawn/Last.fm-Scrobble-Exporter.git
    cd lastfm-scrobble-exporter
    ```
 
